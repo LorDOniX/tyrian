@@ -18,7 +18,11 @@
     "dev:level4": "vite --mode level4",
     "dev:boss4": "vite --mode boss4",
     "dev:level5": "vite --mode level5",
-    "dev:boss5": "vite --mode boss5"
+    "dev:boss5": "vite --mode boss5",
+    "upload": "npm run build && wedos-upload"
+  },
+  "wedosUpload": {
+    "remote": "/www/subdom/app/tyrian/"
   },
   "dependencies": {
     "three": "^0.187.0"
@@ -26,6 +30,7 @@
   "devDependencies": {
     "@types/three": "^0.187.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.3.5",
+    "wedos-upload": "github:LorDOniX/wedos-upload"
   }
 }
